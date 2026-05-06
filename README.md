@@ -1,0 +1,1 @@
+Basic webserver designed to be called from an iPhone shortut to create a "airdrop" like experiene for Windows. Supports both files & text and sends a Windows notifiation when something is received.
